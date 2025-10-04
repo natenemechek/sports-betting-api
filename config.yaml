@@ -1,0 +1,71 @@
+# config.yaml
+features_ats:
+  - Spread
+  - Spread_Sign
+  - Home
+  - Opp_Win_Pct
+  - Team_PPG
+  - Opp_PPG_Allowed
+  - Team_Spread_Cover_Rate
+  - Injury_Count_Team
+  - Injury_Count_Opp
+  - Team_Elo
+  - Opp_Elo
+  - Elo_Diff
+  - Off_PPG_Team
+  - Def_PPG_Opp
+  - PPG_Diff
+  - Temperature
+  - Wind
+  - Precipitation
+  - Week
+  - Past_Win_Rate
+  - Team_Score_Volatility
+  - Opp_Score_Volatility
+  - public_ats_pct_fav
+  - line_movement
+  - rest_days_team
+  - rest_days_opp
+  - team_pace
+  - opp_pace
+  - red_zone_efficiency_team
+  - red_zone_efficiency_opp
+  - team_dvoa_def
+  - opp_dvoa_def
+  - turnover_diff_team
+  - turnover_diff_opp
+  - qb_rating_diff_team
+  - offseason_impact
+  - Head_To_Head_Cover
+  - Wind_Category
+model_params:
+  rf:
+    max_depth: 5
+    min_samples_split: 5
+    n_estimators: 100
+    random_state: 42
+  xgb:
+    learning_rate: 0.05
+    max_depth: 3
+    n_estimators: 100
+    reg_lambda: 10
+    random_state: 42
+  lgb:
+    learning_rate: 0.01
+    max_depth: 5
+    n_estimators: 100
+    random_state: 42
+    verbosity: -1
+data_paths:
+  csv_files:
+    - 'data/sportsdata_2024.csv'
+    - 'data/sportsdata_2023.csv'
+    - 'data/sportsdata_2022.csv'
+    - 'data/sportsdata_2021.csv'
+  directories:
+    - 'C:\Users\Naten\OneDrive\Documents\EV\sportsref_2024'
+    - 'C:\Users\Naten\OneDrive\Documents\EV\sportsref_2023'
+    - 'C:\Users\Naten\OneDrive\Documents\EV\sportsref_2022'
+    - 'C:\Users\Naten\OneDrive\Documents\EV\sportsref_2021'
+database:
+  url: sqlite:///sports_data.db
